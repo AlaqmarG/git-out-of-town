@@ -54,6 +54,14 @@ docs/              Product, judging, demo, operations
 
 See the [Devpost draft](docs/devpost-final-draft.md), [judging criteria](docs/judging-criteria.md), [demo runbook](docs/DEMO-RUNBOOK.md) and [ops notes](docs/OPS.md).
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md), the [Code of Conduct](CODE_OF_CONDUCT.md) and [SECURITY.md](SECURITY.md).
+
+## License
+
+No license has been chosen yet, so all rights are reserved for now.
+
 ## Credits
 
 Built by Alaqmar Gandhi and Connor Bernard. Connor made the pitch deck, the Devpost and judging docs, the app icons and the first Reve sticker bundle.
