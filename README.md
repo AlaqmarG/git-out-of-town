@@ -60,7 +60,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md), the [Code of Conduct](CODE_OF_CONDUCT.md
 
 ## License
 
-No license has been chosen yet, so all rights are reserved for now.
+Apache 2.0, see LICENSE and NOTICE
 
 ## Credits
 
