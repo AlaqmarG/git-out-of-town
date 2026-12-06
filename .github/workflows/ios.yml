@@ -25,7 +25,7 @@ jobs:
     # macOS runners bill at 10x on private repos. Once this repo is public it is free.
     runs-on: macos-15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # The project targets iOS 26.2 and uses SWIFT_DEFAULT_ACTOR_ISOLATION,
       # which requires Xcode 26. The runner's default Xcode (16.x) ignores the
